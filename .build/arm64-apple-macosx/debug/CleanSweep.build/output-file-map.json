@@ -2,6 +2,36 @@
   "": {
     "swift-dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/master.swiftdeps"
   },
+  "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweep/DesignSystem/Badge.swift": {
+    "dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Badge.d",
+    "object": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Badge.swift.o",
+    "swiftmodule": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Badge~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Badge.swiftdeps"
+  },
+  "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweep/DesignSystem/Button.swift": {
+    "dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Button.d",
+    "object": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Button.swift.o",
+    "swiftmodule": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Button~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Button.swiftdeps"
+  },
+  "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweep/DesignSystem/DesignTokens.swift": {
+    "dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/DesignTokens.d",
+    "object": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/DesignTokens.swift.o",
+    "swiftmodule": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/DesignTokens~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/DesignTokens.swiftdeps"
+  },
+  "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweep/DesignSystem/IconButton.swift": {
+    "dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/IconButton.d",
+    "object": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/IconButton.swift.o",
+    "swiftmodule": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/IconButton~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/IconButton.swiftdeps"
+  },
+  "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweep/DesignSystem/IconWithBackground.swift": {
+    "dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/IconWithBackground.d",
+    "object": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/IconWithBackground.swift.o",
+    "swiftmodule": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/IconWithBackground~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/IconWithBackground.swiftdeps"
+  },
   "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweep/Models/AppState.swift": {
     "dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/AppState.d",
     "object": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/AppState.swift.o",
@@ -25,6 +55,12 @@
     "object": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Utils.swift.o",
     "swiftmodule": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Utils~partial.swiftmodule",
     "swift-dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/Utils.swiftdeps"
+  },
+  "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweep/Views/BarStripesLoadingIndicator.swift": {
+    "dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/BarStripesLoadingIndicator.d",
+    "object": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/BarStripesLoadingIndicator.swift.o",
+    "swiftmodule": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/BarStripesLoadingIndicator~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/BarStripesLoadingIndicator.swiftdeps"
   },
   "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweep/Views/CompletionSummaryView.swift": {
     "dependencies": "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweep.build/CompletionSummaryView.d",

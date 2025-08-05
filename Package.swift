@@ -1,25 +1,18 @@
-// swift-tools-version: 6.0
+// swift-tools-version:5.9
 import PackageDescription
 
 let package = Package(
-    name: "CleanSweep",
+    name: "CleanSweepApp",
     platforms: [
-        .macOS(.v15) // macOS Sequoia 15
+        .macOS(.v13)
     ],
     products: [
-        .executable(
-            name: "CleanSweep",
-            targets: ["CleanSweep"]
-        )
-    ],
-    dependencies: [
-        // Add any additional dependencies here if needed
+        .executable(name: "CleanSweepApp", targets: ["CleanSweepApp"])
     ],
     targets: [
         .executableTarget(
-            name: "CleanSweep",
-            dependencies: [],
-            path: "Sources/CleanSweep"
+            name: "CleanSweepApp",
+            dependencies: []
         )
     ]
 )

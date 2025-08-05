@@ -1,23 +1,39 @@
-# CleanSweep - macOS App Uninstaller
+# CleanSweep
 
-A modern, Electron-based macOS application for thoroughly uninstalling applications and their associated files.
+CleanSweep is a macOS application designed to help you thoroughly uninstall applications, while also showing useful statistics such as file count and reclaimable space.
 
 ## Features
 
-- **🎯 Drag & Drop Interface**: Simply drag .app bundles to scan for associated files
-- **🔍 Comprehensive Scanning**: Finds preferences, caches, logs, crash reports, launch agents, and more
-- **⚡ Async Operations**: Smooth UI with operations running on background threads
-- **🎨 Modern UI**: Built with React and styled-components, follows modern design principles
-- **📊 Progress Tracking**: Visual feedback for scanning and deletion operations
-- **📈 Completion Summary**: Shows reclaimed disk space after uninstall
+- **File Scanning**: Scan applications to locate all related files for complete removal.
+- **Selective Deletion**: Choose which files to delete, giving you full control.
+- **Progress Indicators**: Intuitive progress bars and loading indicators during file scanning and deletion.
+- **Design System**: Consistent and modular design using SwiftUI components.
 
-## Technology Stack
+## Requirements
 
-- **Frontend**: React 18 with Hooks
-- **Desktop**: Electron 27
-- **Styling**: Styled-components with CSS-in-JS
-- **Animations**: Framer Motion for smooth transitions
-- **Build Tool**: Create React App
+- macOS 11.0+
+- Xcode 12.5+
+
+## Getting Started
+
+### Installation
+
+1. Clone the repository:
+   ```sh
+   git clone https://github.com/YourUsername/CleanSweep.git
+   cd CleanSweep
+   ```
+
+2. Open CleanSweep.xcodeproj in Xcode.
+
+3. Build and Run the project using Xcode.
+
+### Usage
+
+1. Drop an application onto the main interface to begin scanning.
+2. Review the list of files found.
+3. Select the files you wish to remove and click 'Delete Selected'.
+4. Use the progress indicators to track the deletion process.
 
 ## Getting Started
 
