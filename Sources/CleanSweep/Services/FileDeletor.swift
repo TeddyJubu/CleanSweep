@@ -67,6 +67,7 @@ class FileDeletor: ObservableObject {
     }
     
     /// Deletes a single item (file or directory)
+    @MainActor
     private func deleteItem(at path: String, type: FileType) async throws -> DeletionResult {
         let url = URL(fileURLWithPath: path)
         
@@ -114,6 +115,7 @@ class FileDeletor: ObservableObject {
     }
     
     /// Checks if an application is currently running
+    @MainActor
     private func isAppRunning(at path: String) async throws -> Bool {
         let appName = URL(fileURLWithPath: path).deletingPathExtension().lastPathComponent
         let runningApps = NSWorkspace.shared.runningApplications
@@ -124,6 +126,7 @@ class FileDeletor: ObservableObject {
     }
     
     /// Attempts to quit a running application
+    @MainActor
     private func quitApp(at path: String) async throws -> Bool {
         let appName = URL(fileURLWithPath: path).deletingPathExtension().lastPathComponent
         let runningApps = NSWorkspace.shared.runningApplications

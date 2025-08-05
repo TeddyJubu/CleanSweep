@@ -7,7 +7,7 @@ struct HeaderView: View {
         HStack {
             VStack(alignment: .leading, spacing: 8) {
                 Text("CleanSweep")
-                    .font(.system(size: 56, weight: .semibold, design: .default))
+                    .font(.system(size: 32, weight: .semibold, design: .default))
                     .foregroundColor(.primary)
                 
                 Text("Thoroughly uninstall macOS applications")

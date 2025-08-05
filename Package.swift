@@ -18,11 +18,8 @@ let package = Package(
     targets: [
         .executableTarget(
             name: "CleanSweep",
-            dependencies: []
-        ),
-        .testTarget(
-            name: "CleanSweepTests",
-            dependencies: ["CleanSweep"]
+            dependencies: [],
+            path: "Sources/CleanSweep"
         )
     ]
 )

@@ -6,6 +6,7 @@ struct DropZoneView: View {
     let onAppDrop: (String) async -> Void
     
     @State private var isDragging = false
+    @State private var isHovering = false
     
     var body: some View {
         ZStack {
@@ -25,7 +26,7 @@ struct DropZoneView: View {
                 
             VStack(spacing: 8) {
                 Image(systemName: isDragging ? "tray.and.arrow.down.fill" : "plus.rectangle.on.folder.fill")
-                    .font(.system(size: 80))
+                    .font(.system(size: 48))
                     .foregroundColor(isDragging ? .primary : .secondary)
                 
                 Text(isDragging ? "Drop to scan" : "Select apps or drag to uninstall")
@@ -40,22 +41,25 @@ struct DropZoneView: View {
                         .fontWeight(.medium)
                         .padding()
                         .frame(maxWidth: .infinity)
-                        .background(isDragging ? Color.accentColor : Color.secondary.opacity(0.3))
+                    .background(isDragging ? Color.purple : (isHovering ? Color.purple.opacity(0.9) : Color.purple.opacity(0.7)))
                         .foregroundColor(.white)
                         .cornerRadius(8)
                 }
                 .buttonStyle(.plain)
+                .onHover { hovering in
+                    isHovering = hovering
+                }
                 .padding(.horizontal, 24)
                 .padding(.top, 16)
             }
         }
-        .frame(maxWidth: 400, maxHeight: 400)
+        .frame(maxWidth: 300, maxHeight: 300)
         .contentShape(Rectangle())
         .onDrop(of: [.fileURL], isTargeted: $isDragging) { providers in
             Task {
                 if let provider = providers.first {
                     _ = provider.loadObject(ofClass: URL.self) { object, error in
-                        if let url = object as? URL, url.pathExtension == "app" {
+                        if let url = object, url.pathExtension == "app" {
                             Task { @MainActor in
                                 await onAppDrop(url.path)
                             }
@@ -68,17 +72,13 @@ struct DropZoneView: View {
     }
     
     private func handleDrop(providers: [NSItemProvider]) -> Bool {
-        providers.loadFirstObject(ofType: URL.self) { url in
-            if url.pathExtension == "app" {
-                Task { await onAppDrop(url.path) }
-            }
-        }
+        // This function is no longer used since we handle drop directly in the onDrop closure
         return true
     }
     
     private func selectApp() {
         let panel = NSOpenPanel()
-        panel.allowedFileTypes = ["app"]
+        panel.allowedContentTypes = [.applicationBundle]
         panel.allowsMultipleSelection = false
         
         if panel.runModal() == .OK, let url = panel.url {
@@ -87,16 +87,4 @@ struct DropZoneView: View {
     }
 }
 
-extension Array where Element == NSItemProvider {
-    func loadFirstObject<T>(ofType type: T.Type, completion: @escaping (T) -> Void) where T: NSItemProviderReading {
-        if let provider = first(where: { $0.canLoadObject(ofClass: type) }) {
-            _ = provider.loadObject(ofClass: type) { object, error in
-                DispatchQueue.main.async {
-                    if let object = object as? T {
-                        completion(object)
-                    }
-                }
-            }
-        }
-    }
-}
+// Extension removed as it's no longer needed

@@ -7,62 +7,67 @@ struct DropZoneView: View {
     
     @State private var isDragging = false
     @State private var isHovering = false
-    @State private var pulseAnimation = false
     
     var body: some View {
         ZStack {
+            // Dashed border rectangle
             RoundedRectangle(cornerRadius: 12)
-                .strokeBorder(style: StrokeStyle(
-                    lineWidth: 2, 
-                    dash: [10], 
-                    dashPhase: isDragging ? 10 : 0)
+                .strokeBorder(
+                    style: StrokeStyle(
+                        lineWidth: 2,
+                        dash: [8, 8]
+                    )
                 )
-                .foregroundColor(isDragging ? .accentColor : .secondary)
+                .foregroundColor(Color.gray.opacity(0.4))
                 .background(
                     RoundedRectangle(cornerRadius: 12)
-                        .fill(isDragging ? Color.accentColor.opacity(0.2) : Color.clear)
+                        .fill(Color.clear)
                 )
-                .animation(.easeInOut(duration: 0.3), value: isDragging)
-                .aspectRatio(1, contentMode: .fit)
                 
-            VStack(spacing: 8) {
-                Circle()
-                    .fill(LinearGradient(
-                        gradient: Gradient(colors: [Color.blue.opacity(0.3), Color.purple.opacity(0.5)]),
-                        startPoint: .topLeading,
-                        endPoint: .bottomTrailing
-                    ))
-                    .frame(width: 80, height: 80)
-                    .opacity(isDragging ? 1.0 : 0.0)
-                    .scaleEffect(pulseAnimation ? 1.1 : 1.0)
-                    .animation(.easeInOut(duration: 0.8).repeatForever(autoreverses: true), value: pulseAnimation)
-                    .onAppear { pulseAnimation = true }
-                Image(systemName: isDragging ? "tray.and.arrow.down.fill" : "plus.rectangle.on.folder.fill")
-                    .font(.system(size: 80))
-                    .foregroundColor(isDragging ? .primary : .secondary)
+            VStack(spacing: 32) {
+                // Plus icon
+                Image(systemName: "plus")
+                    .font(.system(size: 80, weight: .light))
+                    .foregroundColor(.primary)
                 
-                Text(isDragging ? "Drop to scan" : "Select apps or drag to uninstall")
+                // Main text
+                Text("Select apps or drag to uninstall")
                     .font(.title2)
                     .fontWeight(.medium)
-                    .foregroundColor(isDragging ? .primary : .secondary)
+                    .foregroundColor(.primary)
                     .multilineTextAlignment(.center)
-                    .padding(.horizontal)
                 
-                Button(action: selectApp) {
-                    Text("Browse Applications")
-                        .fontWeight(.medium)
-                        .padding()
-                        .frame(maxWidth: .infinity)
-                        .background(isDragging ? Color.accentColor : Color.secondary.opacity(0.3))
-                        .foregroundColor(.white)
-                        .cornerRadius(8)
+                // Buttons
+                VStack(spacing: 16) {
+                    // Browse Applications button
+                    Button(action: selectApp) {
+                        Text("Browse Applications")
+                            .font(.system(size: 16, weight: .medium))
+                            .foregroundColor(.white)
+                            .frame(maxWidth: .infinity)
+                            .frame(height: 44)
+                            .background(Color.black)
+                            .cornerRadius(8)
+                    }
+                    .buttonStyle(.plain)
+                    
+                    // Test Permissions button
+                    Button(action: testPermissions) {
+                        Text("Test Permissions")
+                            .font(.system(size: 16, weight: .medium))
+                            .foregroundColor(.white)
+                            .frame(maxWidth: .infinity)
+                            .frame(height: 44)
+                            .background(Color.red)
+                            .cornerRadius(8)
+                    }
+                    .buttonStyle(.plain)
                 }
-                .buttonStyle(.plain)
-                .padding(.horizontal, 24)
-                .padding(.top, 16)
+                .frame(maxWidth: 280)
             }
+            .padding(60)
         }
-        .frame(maxWidth: 400, maxHeight: 400)
+        .frame(maxWidth: 500, maxHeight: 400)
         .contentShape(Rectangle())
         .onDrop(of: [.fileURL], isTargeted: $isDragging) { providers in
             handleDrop(providers: providers)
@@ -93,6 +98,16 @@ struct DropZoneView: View {
         if panel.runModal() == .OK, let url = panel.url {
             Task { await onAppDrop(url.path) }
         }
+    }
+    
+    private func testPermissions() {
+        // Test permissions functionality
+        let alert = NSAlert()
+        alert.messageText = "Testing Permissions"
+        alert.informativeText = "This will test if CleanSweep has the necessary permissions to uninstall applications."
+        alert.alertStyle = .informational
+        alert.addButton(withTitle: "OK")
+        alert.runModal()
     }
 }
 

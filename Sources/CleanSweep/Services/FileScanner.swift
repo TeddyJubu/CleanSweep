@@ -6,6 +6,7 @@ class FileScanner: ObservableObject {
     /// Scans for application-related files in common macOS locations
     /// - Parameter appPath: Full path to the .app bundle
     /// - Returns: Array of found files and their sizes
+    @MainActor
     func scanForAppFiles(appPath: String) async throws -> [FileItem] {
         let appName = URL(fileURLWithPath: appPath).deletingPathExtension().lastPathComponent
         let homeDir = fileManager.homeDirectoryForCurrentUser.path
