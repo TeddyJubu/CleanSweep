@@ -1,0 +1,441 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.CleanSweepApp-arm64-apple-macosx15.0-release.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/sources",
+      "importPath" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AudioFeedback.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/CompletionSummaryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/DropZoneView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileDeletor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileScanner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/HeaderView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ProgressView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ScanResultsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/Utils.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "CleanSweepApp",
+      "moduleOutputPath" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/Modules/CleanSweepApp.swiftmodule",
+      "objects" : [
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/App.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/AppState.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/AudioFeedback.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/CompletionSummaryView.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/ContentView.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/DropZoneView.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/FileDeletor.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/FileScanner.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/HeaderView.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/ProgressView.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/ScanResultsView.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/Utils.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-O",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-module-cache-path",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "CleanSweepApp_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "cleansweepapp"
+      ],
+      "outputFileMapPath" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/AudioFeedback.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/CompletionSummaryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/DropZoneView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/FileDeletor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/FileScanner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/HeaderView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/ProgressView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/ScanResultsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/Utils.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/Modules/CleanSweepApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/App.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AppState.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AudioFeedback.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/CompletionSummaryView.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ContentView.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/DropZoneView.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileDeletor.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileScanner.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/HeaderView.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ProgressView.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ScanResultsView.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/Utils.swift"
+      ],
+      "tempsPath" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "CleanSweepApp" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "CleanSweepApp",
+      "-package-name",
+      "cleansweepapp",
+      "-whole-module-optimization",
+      "-num-threads",
+      "8",
+      "-c",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/App.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AppState.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AudioFeedback.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/CompletionSummaryView.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ContentView.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/DropZoneView.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileDeletor.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileScanner.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/HeaderView.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ProgressView.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ScanResultsView.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/Utils.swift",
+      "-I",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-O",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-module-cache-path",
+      "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "CleanSweepApp_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "cleansweepapp",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "CleanSweepApp" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "enableAllTraits" : false
+  },
+  "writeCommands" : {
+    "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/App.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AudioFeedback.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/CompletionSummaryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/DropZoneView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileDeletor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileScanner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/HeaderView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ProgressView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ScanResultsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/Utils.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/sources"
+    },
+    "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/App.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/AudioFeedback.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/CompletionSummaryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/DropZoneView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/FileDeletor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/FileScanner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/HeaderView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/ProgressView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/ScanResultsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.build/Utils.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/CleanSweepApp.product/Objects.LinkFileList"
+    },
+    "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+version: "Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)"
+options: "8978403be43a962c4fc79c0cb305cab2aa0a89c2e37ab3c86f10e64b1d76d9d0"
+build_start_time: [1754384007, 140490000]
+build_end_time: [1754384037, 649959000]
+inputs:
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/App.swift": [1754383731, 469481958]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AppState.swift": [1754383183, 242276439]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/AudioFeedback.swift": [1754383762, 293658631]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/CompletionSummaryView.swift": [1754383194, 295693491]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ContentView.swift": [1754383194, 296629855]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/DropZoneView.swift": [1754383709, 151648136]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileDeletor.swift": [1754383188, 827100642]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/FileScanner.swift": [1754383188, 828016423]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/HeaderView.swift": [1754383767, 623098285]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ProgressView.swift": [1754383194, 298444584]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/ScanResultsView.swift": [1754383194, 298910578]
+  "/Users/teddyburtonburger/Code main/CleanMe/CleanSweepApp/Sources/CleanSweepApp/Utils.swift": [1754383188, 828883662]
