@@ -12,7 +12,10 @@ let package = Package(
     targets: [
         .executableTarget(
             name: "CleanSweepApp",
-            dependencies: []
+            dependencies: [],
+            resources: [
+                .process("GeneratedAssets")
+            ]
         )
     ]
 )

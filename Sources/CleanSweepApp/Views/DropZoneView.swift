@@ -10,64 +10,81 @@ struct DropZoneView: View {
     
     var body: some View {
         ZStack {
-            // Dashed border rectangle
-            RoundedRectangle(cornerRadius: 12)
-                .strokeBorder(
-                    style: StrokeStyle(
-                        lineWidth: 2,
-                        dash: [8, 8]
-                    )
-                )
-                .foregroundColor(Color.gray.opacity(0.4))
-                .background(
-                    RoundedRectangle(cornerRadius: 12)
-                        .fill(Color.clear)
+            // Figma-like overlay + dashed border card
+            RoundedRectangle(cornerRadius: 24)
+                .fill(Color.gray.opacity(0.06))
+                .overlay(
+                    RoundedRectangle(cornerRadius: 24)
+                        .stroke(style: StrokeStyle(lineWidth: 2, dash: [6, 6]))
+                        .foregroundColor(Color(red: 0.77, green: 0.80, blue: 0.85).opacity(0.87))
                 )
                 
             VStack(spacing: 32) {
-                // Plus icon
-                Image(systemName: "plus")
-                    .font(.system(size: 80, weight: .light))
-                    .foregroundColor(.primary)
+                // App icon with badge
+                ZStack(alignment: .topTrailing) {
+                    RoundedRectangle(cornerRadius: 16)
+                        .fill(Color.gray.opacity(0.1))
+                        .frame(width: 80, height: 80)
+                    Image(systemName: "app")
+                        .font(.system(size: 32, weight: .semibold))
+                        .foregroundColor(.secondary)
+                        .offset(y: 8)
+                    Circle()
+                        .fill(Color(red: 0.94, green: 0.26, blue: 0.26)) // #EF4343
+                        .frame(width: 24, height: 24)
+                        .overlay(
+                            Image(systemName: "xmark")
+                                .font(.system(size: 10, weight: .bold))
+                                .foregroundColor(.white)
+                        )
+                        .offset(x: 6, y: -6)
+                }
                 
                 // Main text
-                Text("Select apps or drag to uninstall")
-                    .font(.title2)
-                    .fontWeight(.medium)
-                    .foregroundColor(.primary)
-                    .multilineTextAlignment(.center)
+                VStack(spacing: 12) {
+                    Text("Drag Apps Here")
+                        .font(.system(size: 30, weight: .bold))
+                        .foregroundColor(Color(red: 0.16, green: 0.18, blue: 0.22)) // #292F38
+                    Text("Drag and drop any application to safely and completely\nuninstall it")
+                        .font(.system(size: 16.9))
+                        .foregroundColor(.gray)
+                        .multilineTextAlignment(.center)
+                }
                 
                 // Buttons
                 VStack(spacing: 16) {
-                    // Browse Applications button
+                    // Browse Applications button (light pill with border)
                     Button(action: selectApp) {
-                        Text("Browse Applications")
-                            .font(.system(size: 16, weight: .medium))
-                            .foregroundColor(.white)
-                            .frame(maxWidth: .infinity)
-                            .frame(height: 44)
-                            .background(Color.black)
-                            .cornerRadius(8)
+                        HStack(spacing: 8) {
+                            Image(systemName: "folder")
+                                .font(.system(size: 14, weight: .medium))
+                                .foregroundColor(Color(red: 0.16, green: 0.18, blue: 0.22))
+                            Text("Browse Applications")
+                                .font(.system(size: 15, weight: .bold))
+                                .foregroundColor(Color(red: 0.16, green: 0.18, blue: 0.22))
+                        }
+                        .frame(height: 44)
+                        .padding(.horizontal, 28)
+                        .background(Color.white)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 16)
+                                .stroke(Color(red: 0.89, green: 0.91, blue: 0.92), lineWidth: 1)
+                                .shadow(color: Color.black.opacity(0.05), radius: 2, x: 0, y: 1)
+                        )
+                        .cornerRadius(16)
                     }
                     .buttonStyle(.plain)
                     
-                    // Test Permissions button
-                    Button(action: testPermissions) {
-                        Text("Test Permissions")
-                            .font(.system(size: 16, weight: .medium))
-                            .foregroundColor(.white)
-                            .frame(maxWidth: .infinity)
-                            .frame(height: 44)
-                            .background(Color.red)
-                            .cornerRadius(8)
-                    }
-                    .buttonStyle(.plain)
+                    // Secondary helper text (no second button in figma hero)
+                    Text("Or browse and select applications manually")
+                        .font(.system(size: 13.7))
+                        .foregroundColor(.gray)
                 }
-                .frame(maxWidth: 280)
+                .frame(maxWidth: 672)
             }
-            .padding(60)
+            .padding(.vertical, 86)
         }
-        .frame(maxWidth: 500, maxHeight: 400)
+        .frame(maxWidth: 672, maxHeight: 384)
         .contentShape(Rectangle())
         .onDrop(of: [.fileURL], isTargeted: $isDragging) { providers in
             handleDrop(providers: providers)
@@ -100,15 +117,7 @@ struct DropZoneView: View {
         }
     }
     
-    private func testPermissions() {
-        // Test permissions functionality
-        let alert = NSAlert()
-        alert.messageText = "Testing Permissions"
-        alert.informativeText = "This will test if CleanSweep has the necessary permissions to uninstall applications."
-        alert.alertStyle = .informational
-        alert.addButton(withTitle: "OK")
-        alert.runModal()
-    }
+    private func testPermissions() { }
 }
 
 extension Array where Element == NSItemProvider {

@@ -14,9 +14,15 @@ struct ContentView: View {
             ZStack {
                 switch appState.currentStep {
                 case .drop:
-                    DropZoneView { appPath in
-                        await handleAppDrop(appPath)
+                    VStack { // Center hero
+                        DropZoneView { appPath in
+                            await handleAppDrop(appPath)
+                        }
                     }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
+                    .padding(.horizontal, 32)
+                    .padding(.top, 94)
+                    .padding(.bottom, 158)
                     .transition(.opacity.combined(with: .move(edge: .trailing)))
                     
                 case .scanning, .deleting:
@@ -60,7 +66,7 @@ struct ContentView: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .animation(.easeInOut(duration: 0.3), value: appState.currentStep)
         }
-        .background(Color(.windowBackgroundColor))
+    .background(Color(red: 0.99, green: 0.98, blue: 0.99)) // #FCFCFC
     }
     
     @MainActor

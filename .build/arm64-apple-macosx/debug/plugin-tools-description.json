@@ -3,7 +3,76 @@
 
   ],
   "copyCommands" : {
-
+    "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/089027156deec45745e402f7e7a37d4b30612729.svg" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/GeneratedAssets/089027156deec45745e402f7e7a37d4b30612729.svg"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/089027156deec45745e402f7e7a37d4b30612729.svg"
+        }
+      ]
+    },
+    "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/6bfdbca5949df3bb8310828e18fb1ab27a5bb144.svg" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/GeneratedAssets/6bfdbca5949df3bb8310828e18fb1ab27a5bb144.svg"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/6bfdbca5949df3bb8310828e18fb1ab27a5bb144.svg"
+        }
+      ]
+    },
+    "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/6d534d727ed65daff739f938df14e74395b00878.svg" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/GeneratedAssets/6d534d727ed65daff739f938df14e74395b00878.svg"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/6d534d727ed65daff739f938df14e74395b00878.svg"
+        }
+      ]
+    },
+    "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/82c1ff2ca93262e05b8e506ad84fe2665ff0ba95.svg" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/GeneratedAssets/82c1ff2ca93262e05b8e506ad84fe2665ff0ba95.svg"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/82c1ff2ca93262e05b8e506ad84fe2665ff0ba95.svg"
+        }
+      ]
+    },
+    "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/843772be9dd3e0ac7ecf6fc6e9a77bc4505617f3.svg" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/GeneratedAssets/843772be9dd3e0ac7ecf6fc6e9a77bc4505617f3.svg"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp_CleanSweepApp.bundle/843772be9dd3e0ac7ecf6fc6e9a77bc4505617f3.svg"
+        }
+      ]
+    }
   },
   "explicitTargetDependencyImportCheckingMode" : {
     "none" : {
@@ -17,7 +86,7 @@
 
   ],
   "swiftCommands" : {
-    "C.CleanSweepApp-arm64-apple-macosx15.0-debug.module" : {
+    "C.CleanSweepApp-arm64-apple-macosx16.0-debug.module" : {
       "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
       "fileList" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/sources",
       "importPath" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/Modules",
@@ -96,7 +165,15 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<CleanSweepApp-arm64-apple-macosx16.0-debug.module-resources>"
         },
         {
           "kind" : "file",
@@ -124,7 +201,8 @@
         "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/DropZoneView.swift.o",
         "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/HeaderView.swift.o",
         "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/ProgressView.swift.o",
-        "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/ScanResultsView.swift.o"
+        "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/ScanResultsView.swift.o",
+        "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/resource_bundle_accessor.swift.o"
       ],
       "otherArguments" : [
         "-target",
@@ -253,6 +331,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/Modules/CleanSweepApp.swiftmodule"
         }
       ],
@@ -275,7 +357,8 @@
         "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/Views/DropZoneView.swift",
         "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/Views/HeaderView.swift",
         "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/Views/ProgressView.swift",
-        "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/Views/ScanResultsView.swift"
+        "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/Views/ScanResultsView.swift",
+        "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/DerivedSources/resource_bundle_accessor.swift"
       ],
       "tempsPath" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build",
       "wholeModuleOptimization" : false
@@ -311,6 +394,7 @@
       "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/Views/HeaderView.swift",
       "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/Views/ProgressView.swift",
       "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/Views/ScanResultsView.swift",
+      "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/DerivedSources/resource_bundle_accessor.swift",
       "-I",
       "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/Modules",
       "-target",
@@ -473,6 +557,10 @@
         {
           "kind" : "file",
           "name" : "/Users/teddyburtonburger/Code main/CleanMe/Sources/CleanSweepApp/Views/ScanResultsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/DerivedSources/resource_bundle_accessor.swift"
         }
       ],
       "outputFilePath" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/sources"
@@ -555,6 +643,10 @@
         {
           "kind" : "file",
           "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/Utils.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.build/resource_bundle_accessor.swift.o"
         }
       ],
       "outputFilePath" : "/Users/teddyburtonburger/Code main/CleanMe/.build/arm64-apple-macosx/debug/CleanSweepApp.product/Objects.LinkFileList"

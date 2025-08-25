@@ -8,6 +8,7 @@ struct CleanSweepApp: App {
         WindowGroup {
             ContentView()
                 .environmentObject(appState)
+                .preferredColorScheme(appState.colorScheme)
                 .frame(minWidth: 600, minHeight: 500)
         }
         .windowStyle(.hiddenTitleBar)

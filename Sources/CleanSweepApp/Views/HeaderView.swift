@@ -6,61 +6,39 @@ struct HeaderView: View {
     
     var body: some View {
         HStack {
-            VStack(alignment: .leading, spacing: Spacing.sm) {
-                HStack(spacing: Spacing.md) {
-                    Image(systemName: "app.badge.checkmark")
-                        .font(.system(size: 40, weight: .semibold))
+            // Brand
+            HStack(spacing: Spacing.md) {
+                ZStack {
+                    RoundedRectangle(cornerRadius: 12)
+                        .fill(Color.secondary.opacity(0.12))
+                        .frame(width: 32, height: 32)
+                    Image(systemName: "app.badge")
+                        .font(.system(size: 18, weight: .semibold))
                         .foregroundColor(.accentColor)
-                    
+                }
+                VStack(alignment: .leading, spacing: 2) {
                     Text("CleanSweep")
-                        .font(.system(size: 48, weight: .bold, design: .rounded))
-                        .foregroundStyle(
-                            LinearGradient(
-                                colors: [.accentColor, .blue],
-                                startPoint: .leading,
-                                endPoint: .trailing
-                            )
-                        )
+                        .font(.system(size: 24, weight: .bold))
+                        .foregroundColor(Color(red: 0.16, green: 0.17, blue: 0.20)) // #282C34
+                    Text("Effortless app uninstaller")
+                        .font(.system(size: 13.7))
+                        .foregroundColor(Color.gray)
                 }
-                
-                Text("Thoroughly uninstall macOS applications")
-                    .font(.heading3)
-                    .foregroundColor(.subtextColor)
-                    .fontWeight(.medium)
             }
-            
+
             Spacer()
-            
-            HStack(spacing: 12) {
-                // Statistics (if available)
-                if let summary = appState.deletionSummary {
-                    VStack(alignment: .trailing, spacing: 2) {
-                        Text("\(summary.deletedFiles) files")
-                            .font(.caption)
-                            .foregroundColor(.secondary)
-                        Text(summary.reclaimedSpace.formattedFileSize)
-                            .font(.caption2)
-                            .foregroundColor(.green)
-                            .fontWeight(.semibold)
-                    }
-                    .padding(.horizontal, 8)
-                    .padding(.vertical, 4)
-                    .background(.green.opacity(0.1))
-                    .cornerRadius(6)
+
+            // Theme toggle
+            IconButton(
+                icon: appState.colorScheme == .light ? "moon.fill" : "sun.max.fill",
+                variant: .neutral,
+                size: .medium
+            ) {
+                withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
+                    appState.colorScheme = appState.colorScheme == .light ? .dark : .light
                 }
-                
-                // Dark mode toggle using design system
-                IconButton(
-                    icon: appState.colorScheme == .light ? "moon.fill" : "sun.max.fill",
-                    variant: .neutral,
-                    size: .medium
-                ) {
-                    withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
-                        appState.colorScheme = appState.colorScheme == .light ? .dark : .light
-                    }
-                }
-                .help("Toggle Dark Mode")
             }
+            .help("Toggle Dark Mode")
         }
         .padding(.horizontal, 30)
         .padding(.vertical, 40)
